@@ -1,0 +1,32 @@
+<!-- input tag lidho hoi ama string matching mate vaprai for eg me search kariyu java toh tyare java ane javascript beo related aapse . Search bar ma regex use karvanuj che -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regex</title>
+    <!-- def: String must end with "t" in main string -->
+</head>
+<body>
+
+    <input type="text" id="t1">
+    <input onclick="fun()" type="submit">
+
+    <script>
+        function fun()
+        {
+            pattern=/t$/
+            u=document.getElementById("t1").value
+            if (pattern.test(u))
+            {
+                alert("Perfect")
+            }
+            else
+            {
+                alert("Does not match")
+            }
+        }
+    </script>
+</body>
+</html>

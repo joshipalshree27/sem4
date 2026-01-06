@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+        <input type="text" id="er" placeholder="Enter Enrollment number">
+        <br>
+        <input type="text" id="nm" placeholder="Enter name">
+        <br>
+        <button id="sub">Submit</button>
+        <button id="rem">Remove</button>
+
+    <script>
+        document.getElementById("sub").addEventListener("click",
+        function()
+        {
+            var a=document.getElementById("er").value
+            var b=document.getElementById("nm").value
+
+            localStorage.setItem("Enrollment",a)
+            localStorage.setItem("Name",b)
+            alert("Data added Successfully")
+        }
+        )
+
+        document.getElementById("rem").addEventListener("click",
+        function()
+        {
+            var n=document.getElementById("nm").value
+            localStorage.removeItem("Name",n)
+            console.log(localStorage.getItem("Enrollment"))
+        }
+        )
+    </script>
+    
+</body>
+</html>

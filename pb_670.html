@@ -1,0 +1,37 @@
+<!-- Create a small HTML page where:
+You store three fields in localStorage:
+product = "Laptop"
+price = 50000
+discount = 10
+Retrieve and display the stored product in the console.
+Remove the discount field from localStorage, then print the updated data in the console. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        localStorage.setItem("Product","Laptop")
+        localStorage.setItem("Price",30000)
+        localStorage.setItem("Discount",10)
+
+        console.log(localStorage.getItem("Product"))
+        console.log(localStorage.getItem("Price"))
+        console.log(localStorage.getItem("Discount"))
+
+        localStorage.removeItem("Discount",10)
+        localStorage.removeItem("Username","Palshree")
+
+        console.log("After removing discount")
+        console.log(localStorage.getItem("Product"))
+        console.log(localStorage.getItem("Price"))
+
+        localStorage.setItem("Price",40000)
+        console.log(localStorage.getItem("Price"))
+    </script>
+</body>
+</html>

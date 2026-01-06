@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mouse Up and Mouse Down</title>
+</head>
+<body>
+    <button type="button" id="b1" onmouseover="over()" onmouseout="out()">
+        Hide
+    </button>
+
+    <script>
+        function over()
+        {
+            document.getElementById("b1").style.backgroundColor="red"
+        }
+        function out(){
+            document.getElementById("b1").style.backgroundColor="blue"
+        }
+    </script>
+</body>
+</html>
